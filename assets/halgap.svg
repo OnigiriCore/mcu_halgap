@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="326" viewBox="0 0 1080 326" role="img" aria-labelledby="title desc">
+  <title id="title">MCU HalGap: three recognized names, two gaps</title>
+  <desc id="desc">The example logger matches the GPIO rule but needs watchdog adaptation and a DMA backend. This is a source scan, not a hardware test.</desc>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#254357"/>
+    </pattern>
+  </defs>
+  <rect width="1080" height="326" rx="22" fill="#081923"/>
+  <rect x="403" y="76" width="264" height="220" fill="url(#dots)"/>
+  <g fill="#e9f4fc" font-family="DejaVu Sans, sans-serif">
+    <text x="46" y="58" font-size="34" font-weight="bold">MCU <tspan fill="#58e2d3">HalGap</tspan></text>
+    <text x="1034" y="56" font-size="23" text-anchor="end">3 names recognized<tspan dx="9" fill="#8eacbd">/</tspan><tspan dx="9" fill="#ffbd62">2 gaps</tspan></text>
+  </g>
+  <path d="M46 81H1034" stroke="#294252" stroke-width="2"/>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="26" fill="#e9f4fc">
+    <text x="46" y="140">HAL_GPIO_TogglePin</text>
+    <text x="46" y="208">HAL_IWDG_Refresh</text>
+    <text x="46" y="276">HAL_SPI_Transmit_DMA</text>
+    <text x="695" y="140" fill="#58e2d3">AUTO</text>
+    <text x="695" y="208" fill="#ffbd62">NEEDS_ADAPTATION</text>
+    <text x="695" y="276" fill="#ffbd62">NEEDS_DMA_BACKEND</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M409 131H474L492 113H576L594 131H658" stroke="#58e2d3"/>
+    <path d="M409 199H503M563 199H658M409 267H474L492 249H503M563 249H576L594 267H658" stroke="#ffbd62"/>
+    <g stroke="#ffbd62" fill="#081923">
+      <circle cx="511" cy="199" r="8"/><circle cx="555" cy="199" r="8"/>
+      <circle cx="511" cy="249" r="8"/><circle cx="555" cy="249" r="8"/>
+    </g>
+  </g>
+  <g fill="#58e2d3"><circle cx="409" cy="131" r="5"/><circle cx="658" cy="131" r="5"/></g>
+  <g fill="#ffbd62">
+    <circle cx="409" cy="199" r="5"/><circle cx="658" cy="199" r="5"/>
+    <circle cx="409" cy="267" r="5"/><circle cx="658" cy="267" r="5"/>
+  </g>
+</svg>
