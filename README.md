@@ -1,3 +1,5 @@
+<img align="right" src="onigiri-icon.svg" width="104" alt="mcu_halgap">
+
 # MCU HalGap
 
 Which HAL calls need work before you port an STM32 application? Get a local checklist from the source tree, without a compiler, SDK, or board.
